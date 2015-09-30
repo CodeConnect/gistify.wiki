@@ -3,5 +3,5 @@ Then all you need to do is paste the token to Gistify's options
 
 For example:
 
-![screenshot](https://i.gyazo.com/be713ce6120f65c225443d97539dd6fd.png)
+![screenshot](https://i.gyazo.com/05a88e127d8af6719f1d2a516624936c.png)
 
